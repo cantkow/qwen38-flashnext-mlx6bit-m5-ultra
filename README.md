@@ -13,8 +13,8 @@ info` reports `format: 6-bit, group 32`, weights 147.25 GiB, memory floor 149.25
 `~/.cache/tensorfold/packs` on the first start, so there is nothing to convert.
 
 The recipe is the one-Mac sibling of
-[qwen38-flashnext-int4mixed-2x-dgx-sparks](https://github.com/BobClawblaw/qwen38-flashnext-int4mixed-2x-dgx-sparks) and
-of [glm53-flash-mlx4bit-m5-ultra](https://github.com/BobClawblaw/glm53-flash-mlx4bit-m5-ultra), built to the same
+[qwen38-flashnext-int4mixed-2x-dgx-sparks](https://github.com/cantkow/qwen38-flashnext-int4mixed-2x-dgx-sparks) and
+of [glm53-flash-mlx4bit-m5-ultra](https://github.com/cantkow/glm53-flash-mlx4bit-m5-ultra), built to the same
 rules: a stdlib Python orchestrator, nothing copied, no harness dependencies. Its quality suite and decode ruler run
 against this server from a pinned clone (`python3 -m mac suite|ruler`).
 
@@ -127,7 +127,7 @@ is a data point for that, not a release.
 ## Quick start
 
 ```bash
-git clone https://github.com/BobClawblaw/qwen38-flashnext-mlx6bit-m5-ultra.git && cd qwen38-flashnext-mlx6bit-m5-ultra
+git clone https://github.com/cantkow/qwen38-flashnext-mlx6bit-m5-ultra.git && cd qwen38-flashnext-mlx6bit-m5-ultra
 cp local.example.toml local.toml && $EDITOR local.toml   # port, paths (tensorfold_src, zig) if not the defaults
 python3 -m mac validate            # the settings and the guards, touches nothing
 python3 -m mac up                  # builds the engine once, finds or downloads the weights, waits for the API

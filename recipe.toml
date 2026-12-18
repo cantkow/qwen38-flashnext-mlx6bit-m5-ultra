@@ -56,5 +56,5 @@ drafts = false
 # The Spark recipe's quality suite and decode ruler run against any OpenAI-compatible URL. `python3 -m mac suite|ruler`
 # clones it at this commit under .external/ (git-ignored) and runs them there; nothing of it is copied into this tree.
 [external]
-spark_recipe_repo = "https://github.com/BobClawblaw/qwen38-flashnext-int4mixed-2x-dgx-sparks.git"
+spark_recipe_repo = "https://github.com/cantkow/qwen38-flashnext-int4mixed-2x-dgx-sparks.git"
 spark_recipe_sha = "8a7f4c80f146aeb14eaf7a7002cb07b5ad2fef53"
